@@ -1,0 +1,5 @@
+let str = "45.67px";
+
+let number = parseFloat(str);
+
+console.log(number);
